@@ -1,0 +1,44 @@
+# --- ENV & AUTH ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.crt
+secrets.json
+auth.json
+token.json
+*.token
+
+# --- NODE / DOTNET / PYTHON (include what applies) ---
+node_modules/
+dist/
+build/
+bin/
+obj/
+__pycache__/
+*.pyc
+
+# --- IDE / EDITOR ---
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (CLion, Rider, IntelliJ, PyCharm)
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.dbmdl
+
+# --- OS JUNK ---
+.DS_Store
+Thumbs.db
+
+# --- LOGS ---
+*.log
+logs/
