@@ -1,0 +1,1 @@
+// token validation for entra id
