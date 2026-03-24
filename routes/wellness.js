@@ -10,7 +10,7 @@ router.post('/',(req, res) => {
     res.status(201).json(entry);
 });
 
-router.get('/', (req, res) => {
+router.get('/', (_req, res) => {
     res.json(entries);
 });
 
